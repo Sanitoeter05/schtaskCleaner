@@ -1,0 +1,23 @@
+{
+  "name": "schtaskcleaner",
+  "version": "1.0.0",
+  "description": "semi-automated autorun-task cleaner for windows",
+  "keywords": [
+    "windows"
+  ],
+  "homepage": "https://github.com/Sanitoeter05/schtaskCleaner#readme",
+  "bugs": {
+    "url": "https://github.com/Sanitoeter05/schtaskCleaner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sanitoeter05/schtaskCleaner.git"
+  },
+  "license": "ISC",
+  "author": "sanitoeter05",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node dist/index.js"
+  }
+}
