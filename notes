@@ -1,5 +1,4 @@
 Fetch command
-schtasks /query /FO Table 
 
 remove command
 schtasks /delete /tn "TASKName" /f
